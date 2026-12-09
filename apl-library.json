@@ -1,18 +1,19 @@
 {
-  "name": "celery",
-  "version": "1.0.0",
-  "title": "مكتبة celery للغة APL",
-  "description": "كلمات عربية للغة APL تلف celery.",
-  "entry": "celery_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "celery"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "celery"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-celery"
+ "name": "celery",
+ "version": "1.0.0",
+ "title": "مكتبة celery للغة APL",
+ "description": "كلمات عربية للغة APL تلف celery.",
+ "entry": "celery_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "celery"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "celery"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-celery",
+ "package": "celery"
 }
